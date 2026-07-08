@@ -1,0 +1,111 @@
+INTERVIEW REPORT
+============================================================
+
+NOTE: Interview ended early due to low performance.
+
+Overall Score: 4.33/10
+
+Areas For Improvement:
+- Add domain-specific steps (e.g., for soccer boots: playing surface FG/AG/SG, fit/foot shape, traction needs, durability) and try-on guidance.
+- Add concrete actions taken (e.g., offering an ETA, prioritizing the order, providing alternatives or a small goodwill gesture).
+- Add concrete specifics (e.g., the actual ETA provided, how prioritization was executed, or any constraints).
+- Add concrete techniques (e.g., count change back to the customer, use the register subtotal, one-customer-at-a-time cash handling, organize bills by denomination, verify large bills) to show practical procedure.
+- Provide a specific example from coaching or umpiring using a clear structure (e.g., Situation, Task, Action, Result) and outline the steps you took.
+- Provide a specific STAR example (Situation, Task, Action, Result) as requested, even if brief
+- Provide STAR structure with explicit details, especially the exact words used and step-by-step actions.
+
+============================================================
+
+QUESTION-WISE FEEDBACK
+
+Question:
+What strategies would you use to help a customer choose the right sports gear—for example, soccer boots—based on their needs and budget?
+
+Answer:
+I would first understand the customer's need, budget, and skill level. Then I would recommend suitable products, explain their features, and let the customer compare options before making a decision.
+
+Score: 6.3/10
+
+Weakness:
+Add domain-specific steps (e.g., for soccer boots: playing surface FG/AG/SG, fit/foot shape, traction needs, durability) and try-on guidance.
+
+------------------------------------------------------------
+
+Question:
+Tell me about a time you dealt with a difficult or impatient customer while working at the soccer club canteen. What did you do and what was the outcome?
+
+Answer:
+At the soccer club canteen, an impatient customer was upset about the waiting time. I stayed calm, apologized,
+
+Score: 3.9/10
+
+Weakness:
+Add concrete actions taken (e.g., offering an ETA, prioritizing the order, providing alternatives or a small goodwill gesture).
+
+------------------------------------------------------------
+
+Question:
+After you apologized, what exactly did you do next—did you give an ETA, prioritize their order, offer an alternative or a small goodwill gesture, and what was the outcome?
+
+Answer:
+After apologizing, I told the customer the waiting time, prioritized the order where possible, and thanked them for their patience. They appreciated the update and left satisfied.
+
+Score: 7.2/10
+
+Weakness:
+Add concrete specifics (e.g., the actual ETA provided, how prioritization was executed, or any constraints).
+
+------------------------------------------------------------
+
+Question:
+How do you ensure accuracy and prevent errors when handling cash and operating a register during busy periods?
+
+Answer:
+Just stay calm and focused. Carefully enter each order, double-check the amount before giving change, and make sure every transaction is accurate.
+
+Score: 6.3/10
+
+Weakness:
+Add concrete techniques (e.g., count change back to the customer, use the register subtotal, one-customer-at-a-time cash handling, organize bills by denomination, verify large bills) to show practical procedure.
+
+------------------------------------------------------------
+
+Question:
+Describe a situation as an assistant coach or umpire where you had to lead younger players or resolve a conflict. What steps did you take?
+
+Answer:
+I can't think of anything.
+
+Score: 0.3/10
+
+Weakness:
+Provide a specific example from coaching or umpiring using a clear structure (e.g., Situation, Task, Action, Result) and outline the steps you took.
+
+------------------------------------------------------------
+
+Question:
+Think back to a time you helped with a youth practice or umpired a tense game—can you describe one specific incident using Situation, Task, Action, Result, and detail the concrete steps you took (what you said/did) to lead the younger players or resolve the conflict?
+
+Answer:
+I do not recall.
+
+Score: 0.3/10
+
+Weakness:
+Provide a specific STAR example (Situation, Task, Action, Result) as requested, even if brief
+
+------------------------------------------------------------
+
+Question:
+Think of the most recent youth practice you helped with or a tense game you umpired—even if informal. Can you walk me through one specific moment using STAR: (S) what was happening, (T) what you needed to achieve, (A) the exact words you used and steps you took, and (R) what changed as a result?
+
+Answer:
+During a youth practice, 2 players argued over a foul. I stayed calm, listened to both sides, explained the rules clearly, and encouraged them to continue playing. They accepted the decision, and the practice continued smoothly.
+
+Score: 6/10
+
+Weakness:
+Provide STAR structure with explicit details, especially the exact words used and step-by-step actions.
+
+------------------------------------------------------------
+

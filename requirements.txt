@@ -1,0 +1,13 @@
+flask
+flask-cors
+python-dotenv
+requests
+pypdf
+assemblyai
+openai
+
+# --- New, for LiveKit integration ---
+livekit
+livekit-agents
+livekit-plugins-assemblyai
+av
